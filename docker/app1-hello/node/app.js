@@ -6,7 +6,7 @@ const HOSTNAME = process.env.HOSTNAME || require('os').hostname();
 
 app.get("/", (req, res) => {
   res.json({
-    message: "Hello from Simple App (Node)",
+    message: "Hola desde la App de: (Node)",
     env: ENV,
     container: HOSTNAME
   });
